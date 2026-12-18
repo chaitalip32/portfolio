@@ -5,7 +5,7 @@ Welcome to my personal developer portfolio! This website showcases my technical 
 
 ## 🌐 Live Portfolio
 
-[Visit My Portfolio](YOUR_NETLIFY_URL)
+[Visit My Portfolio](https://chaitali-pednekar.netlify.app/)
 
 ## 👩‍💻 About Me
 
@@ -54,7 +54,7 @@ portfolio/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/chaitalip32/portfolio.git
 ```
 
 Navigate to the project directory:
@@ -83,10 +83,8 @@ npm run build
 
 ## 📬 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- GitHub: YOUR_GITHUB_URL
-- Portfolio: YOUR_NETLIFY_URL
+- LinkedIn: https://www.linkedin.com/in/chaitalipednekar/
+- GitHub: https://github.com/chaitalip32
+- Portfolio: https://chaitali-pednekar.netlify.app/
 
 ---
-
-⭐ Thank you for visiting my portfolio!
